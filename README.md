@@ -29,7 +29,7 @@ sudo apt install -y mariadb-server
 ```
 
 ```bash
-sudo mysql_secure_installation
+sudo mariadb_secure_installation
 ```
 
 Tip: During ``` mysql_secure_installation```, it is highly recommended to set a strong root password, remove anonymous users, and disallow root login remotely.
